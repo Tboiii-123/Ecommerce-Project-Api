@@ -1,0 +1,4 @@
+analysis.txt
+data.txt
+__pycache__/
+*.py[cod]
